@@ -3,7 +3,7 @@
 Software developer building developer tools, command-line utilities and self-hosted web apps.
 Most of what I make starts as something I wanted for my own workflow.
 
-🌐 [duy.run](https://duy.run) · 💼 [LinkedIn](https://www.linkedin.com/in/vinhduyhua/)
+🌐 [duy.run](https://duy.run) · 💼 [LinkedIn](https://www.linkedin.com/in/vinhduyhua/) · ✉️ [mail@duy.run](mailto:mail@duy.run)
 
 ### Featured projects
 
