@@ -5,6 +5,8 @@ Most of what I make starts as something I wanted for my own workflow.
 
 🌐 [duy.run](https://duy.run) · 💼 [LinkedIn](https://www.linkedin.com/in/vinhduyhua/) · ✉️ [mail@duy.run](mailto:mail@duy.run)
 
+[![Unofficial Advent of Code 2026 badge: 4 stars](https://img.shields.io/badge/Advent%20of%20Code%202026-4%20stars-7256b3?logo=adventofcode&logoColor=white)](https://adventofcode.com/2026)
+
 ### Featured projects
 
 - **[clam](https://github.com/dh1011/clam)**: Call an LLM or coding agent (built-in, Codex, Claude Code, OpenCode) straight from your Bash, zsh or PowerShell prompt, without getting in the way of regular commands. Requests go to the agent, commands run untouched, and the agent asks before changing files or running anything. A single static Go binary for Linux, macOS, FreeBSD and Windows. [Website](https://duy.run/clam)
