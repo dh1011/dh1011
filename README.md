@@ -5,7 +5,7 @@ Most of what I make starts as something I wanted for my own workflow.
 
 🌐 [duy.run](https://duy.run) · 💼 [LinkedIn](https://www.linkedin.com/in/vinhduyhua/) · ✉️ [mail@duy.run](mailto:mail@duy.run)
 
-[![Unofficial Advent of Code 2026 badge: 4 stars](https://img.shields.io/badge/Advent%20of%20Code%202026-4%20stars-7256b3?logo=adventofcode&logoColor=white)](https://adventofcode.com/2026)
+[![Unofficial Advent of Code 2026 badge: 6 stars](https://img.shields.io/badge/Advent%20of%20Code%202026-6%20stars-7256b3?logo=adventofcode&logoColor=white)](https://adventofcode.com/2026)
 
 ### Featured projects
 
