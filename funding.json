@@ -1,0 +1,96 @@
+{
+  "$schema": "https://fundingjson.org/schema/v1.1.1.json",
+  "version": "v1.1.1",
+  "entity": {
+    "type": "individual",
+    "role": "maintainer",
+    "name": "Duy Hua",
+    "email": "mail@duy.run",
+    "description": "I maintain MCP for Firefox and clam. I also added traffic summaries to my own copy of Babyshark. I want people to be able to check what these tools will do and what data they will send before they give permission.",
+    "webpageUrl": {
+      "url": "https://github.com/dh1011"
+    }
+  },
+  "projects": [
+    {
+      "guid": "firefox-mcp",
+      "name": "MCP for Firefox",
+      "description": "MCP for Firefox lets an agent use sites where you are already signed in. The agent works in separate tabs, and you can stop it from the toolbar. I want you to be able to choose which sites it can visit. I will test what happens when a site sends the agent to another site, when you take permission away and when the agent reconnects. I will publish the tests and list the Firefox versions I checked.",
+      "webpageUrl": {
+        "url": "https://github.com/dh1011/firefox-mcp"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/dh1011/firefox-mcp"
+      },
+      "licenses": [
+        "spdx:Apache-2.0"
+      ],
+      "tags": [
+        "firefox",
+        "mcp",
+        "privacy"
+      ]
+    },
+    {
+      "guid": "clam",
+      "name": "clam",
+      "description": "clam lets you ask questions at the same prompt where you run commands. It checks each line on your computer to tell a question from a command. I will test how Bash, zsh and PowerShell handle lines that could mean either, including commands with quotes. I will also test that cancelling a request stops the action and explain when the built-in agent asks for permission and when an external agent sets its own rules.",
+      "webpageUrl": {
+        "url": "https://github.com/dh1011/clam"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/dh1011/clam"
+      },
+      "licenses": [
+        "spdx:MIT"
+      ],
+      "tags": [
+        "shell",
+        "developer-tools",
+        "terminal"
+      ]
+    },
+    {
+      "guid": "babyshark",
+      "name": "Babyshark traffic summaries (independent fork)",
+      "description": "I added a way to summarize network traffic in the terminal in my fork of vignesh07/babyshark. This request covers only my changes. The summary feature can send details about network connections to an outside service. I will add a preview so users can see what would be sent and remove identifying details first. I will use sample traffic to test that the service receives only what the preview shows and that cancelling sends nothing. My changes are in commit 4395e05 and its parent.",
+      "webpageUrl": {
+        "url": "https://github.com/dh1011/babyshark"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/dh1011/babyshark"
+      },
+      "licenses": [
+        "spdx:MIT"
+      ],
+      "tags": [
+        "networking",
+        "privacy",
+        "terminal"
+      ]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "transfer",
+        "type": "bank",
+        "description": "Please contact me by email to arrange payment details privately."
+      }
+    ],
+    "plans": [
+      {
+        "guid": "user-control",
+        "status": "active",
+        "name": "Permission controls and privacy tests for three developer tools",
+        "description": "$10,000 for site permissions and tests in MCP for Firefox, $10,000 for shell and permission tests in clam, and $5,000 for the preview and privacy tests in my Babyshark fork. I will publish the tests and instructions under each project's existing license.",
+        "amount": 25000,
+        "currency": "USD",
+        "frequency": "one-time",
+        "channels": [
+          "transfer"
+        ]
+      }
+    ]
+  }
+}
